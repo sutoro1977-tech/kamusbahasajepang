@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(156, 163, 175, 0.3); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(156, 163, 175, 0.5); }
+.safe-pb { padding-bottom: env(safe-area-inset-bottom, 20px); }
